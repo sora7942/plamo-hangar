@@ -1,6 +1,8 @@
 {
-"updatedAt":"2026-12-04T06:29:20+09:00",
+"updatedAt":"2026-12-06T12:11:03+09:00",
 "posts":{
+"139900":{"date":"2026-12-04","title":"12/4(금) 아오시마,토미텍 등 프라모델 키트 입고안내","state":"no-bd","sale":"2026-12-04","restock":false,"rows":0},
+"139899":{"date":"2026-12-04","title":"12/5(토) 판매예정 반다이 제품리스트 안내","state":"done","sale":"2026-12-05","restock":false,"rows":6},
 "139882":{"date":"2026-12-02","title":"굿스마일 피규어/프라모델 신제품 입고안내","state":"no-bd","sale":null,"restock":false,"rows":0},
 "139877":{"date":"2026-12-02","title":"MENG MODEL 입고 안내","state":"no-bd","sale":null,"restock":false,"rows":0},
 "139833":{"date":"2026-11-26","title":"10/28(토) 판매예정 반다이 제품리스트 안내","state":"done","sale":"2026-10-28","restock":false,"rows":24},
@@ -705,6 +707,12 @@
 "BD5184471":{"catalogId":"bh-01_7262","method":"fuzzy","score":100.0,"margin":100.0,"nameOk":true,"nameApplied":false,"post":"139833","at":"2026-11-29T11:59:40+09:00"}
 },
 "rows":[
+{"post":"139899","postDate":"2026-12-04","code":"BD5058776","name":"[HGUC083] 1/144 MSN-03 야크트 도가 규네이 전용기(Jagd Doga Gyunei Guss custom) - 기동전사 건담 역습의 샤아(프라모델)","price":28600},
+{"post":"139899","postDate":"2026-12-04","code":"BD5058778","name":"[HGUC085] 1/144 RGZ-91 리가지(Re-GZ) - 기동전사 건담 역습의 샤아(프라모델)","price":33000},
+{"post":"139899","postDate":"2026-12-04","code":"BD5059158","name":"[HGUC047] 1/144 RX-78 NT-1 건담 알렉스(Alex) - 기동전사 건담 0080:주머니(포켓) 속의 전쟁(프라모델)","price":19800},
+{"post":"139899","postDate":"2026-12-04","code":"BD5066306","name":"[HGCE248] 1/144 겔구그 메나스(GELGOOG Menace) - 기동전사 건담 시드 프리덤(프라모델)","price":31900},
+{"post":"139899","postDate":"2026-12-04","code":"BD5061589","name":"[MG] 1/100 RX-0 풀아머 유니콘 건담 VER.KA(FULL ARMOR UNICORN GUNDAM) - 기동전사 건담 UC(프라모델)","price":105600},
+{"post":"139899","postDate":"2026-12-04","code":"BD5068575","name":"[30MM_AC_05] 밀크 투스(MILK TOOTH) - 아머드코어6 루비콘의 화염(프라모델)","price":38500},
 {"post":"139833","postDate":"2026-11-26","code":"BD5062168","name":"[EG10] 1/144 스트라이크 건담(엔트리 그레이드/ENTRY GRADE) - 기동전사 건담 시드(프라모델)","price":7700},
 {"post":"139833","postDate":"2026-11-26","code":"BD5065723","name":"[SD월드히어로즈35] 은밀 건담 에어리얼(ONMITSU GUNDAM AERIAL)(프라모델)","price":17600},
 {"post":"139833","postDate":"2026-11-26","code":"BD5057977","name":"[HGIBO01] 1/144 ASW-G-08 건담 발바토스 - 기동전사 건담 쳘혈의 오펀스(프라모델)","price":13200},
