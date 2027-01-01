@@ -1,6 +1,11 @@
 {
-"updatedAt":"2026-12-29T13:12:06+09:00",
+"updatedAt":"2027-01-01T11:40:27+09:00",
 "items":[
+{"id":"pb-new-item-1000261919","type":"pb-new","date":"2027-04","added":"2027-01-01T11:40:27+09:00","catalogId":"pb-item-1000261919","title":"HG 1/144 バイファム ツインムーバー装備型","titleKo":"HG 1/144 바이팜 트윈 무버 장비형","url":"https://p-bandai.jp/item/item-1000261919/","image":null,"source":"bandai-hobby"},
+{"id":"bh-new-01_7464","type":"new","date":"2027-04","added":"2027-01-01T11:40:27+09:00","catalogId":"bh-01_7464","title":"HG GUNDAM ROGUE ORBIT 新商品A(仮)","titleKo":"HG GUNDAM ROGUE ORBIT 신상품A(가칭)","url":"https://bandai-hobby.net/item/01_7464/","image":null,"source":"bandai-hobby"},
+{"id":"bh-new-01_7438","type":"new","date":"2027-04","added":"2027-01-01T11:40:27+09:00","catalogId":"bh-01_7438","title":"HG 1/144 グフイグナイテッドカスタム","titleKo":"HG 1/144 그프 이그나이티드 커스텀","url":"https://bandai-hobby.net/item/01_7438/","image":null,"source":"bandai-hobby"},
+{"id":"bh-new-01_7436","type":"new","date":"2027-04","added":"2027-01-01T11:40:27+09:00","catalogId":"bh-01_7436","title":"HG 1/144 ザクゼニス","titleKo":"HG 1/144 자쿠 제니스","url":"https://bandai-hobby.net/item/01_7436/","image":null,"source":"bandai-hobby"},
+{"id":"bh-new-01_7435","type":"new","date":"2027-04","added":"2027-01-01T11:40:27+09:00","catalogId":"bh-01_7435","title":"HG 1/144 ガンダムZERO","titleKo":"HG 1/144 건담ZERO","url":"https://bandai-hobby.net/item/01_7435/","image":null,"source":"bandai-hobby"},
 {"id":"bh-new-01_7563","type":"new","date":"2027-01-09","added":"2026-12-29T13:12:06+09:00","catalogId":"bh-01_7563","title":"HG 1/144 ガンダムベース限定 百式(OLD KIT TRIBUTE Ver.)","titleKo":"HG 1/144 건담베이스 한정 백식(OLD KIT TRIBUTE Ver.)","url":"https://bandai-hobby.net/item/01_7563/","image":null,"source":"bandai-hobby"},
 {"id":"jh-140035-BD5184502","type":"kr-new","date":"2026-12-24","added":"2026-12-25T11:27:57+09:00","catalogId":null,"title":"[HG] 뉴 도로로 로보(New DORORO ROBO) - 개구리 중사 케로로(프라모델)","titleKo":"HG 뉴 도로로 로보","url":"https://www.joyhobby.co.kr/mall/board_view.asp?SiteID=joyhobby&BoardCode=notice&B_iID=140035","image":null,"source":"joyhobby"},
 {"id":"jh-140035-BD5184486","type":"kr-new","date":"2026-12-24","added":"2026-12-25T11:27:57+09:00","catalogId":null,"title":"[30MF_ITS_06] 아이템샵6 골드/실버 옵션(ITEM SHOP 6 GOLD / SILVER OPTION)(프라모델)","titleKo":"아이템샵6 골드/실버 옵션","url":"https://www.joyhobby.co.kr/mall/board_view.asp?SiteID=joyhobby&BoardCode=notice&B_iID=140035","image":null,"source":"joyhobby"},
